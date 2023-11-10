@@ -6,9 +6,9 @@
 * [Выход из системы](api\users\logout)
 
 Кассы
-* [Список касс](api/users/kassas)
-* [Создать кассу](api/users/kassas/new)
-* [Отвязка кассы от пользователя](api/users/kassas/unlink)
+* [Список касс](api\users\kassas)
+* [Создать кассу](api\users\kassas\new)
+* [Отвязка кассы от пользователя](api\users\kassas\unlink)
 
 ## Операции на кассе
-* [Привязка кассы к пользователю](api/kassas/link)
+* [Привязка кассы к пользователю](api\kassas\link)

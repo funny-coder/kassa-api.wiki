@@ -3,7 +3,7 @@
 * [Регистрация](api\users\registrations)
 * [Подтверждение эл. почты](api\users\confirm-email)
 * [Авторизация (вход в систему)](api\users\login)
-* [Выход из системы](api\users\login)
+* [Выход из системы](api\users\logout)
 
 Кассы
 * [Список касс](api/users/kassas)

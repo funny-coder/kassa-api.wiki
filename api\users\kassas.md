@@ -1,6 +1,12 @@
 `GET` `api/users/kassas`
 
+Для этого запроса требуется токен пользователя
 
+Пример
+```
+curl --location 'domain/api/users/kassas' \
+--header 'token: g38bXqLj8vGxV0c0TghTKfYeWuzwW2gcA2LGe58M'
+```
 
 Пример ответа
 

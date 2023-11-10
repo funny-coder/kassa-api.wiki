@@ -1,0 +1,1 @@
+* [Регистрация](api/users/registrations)

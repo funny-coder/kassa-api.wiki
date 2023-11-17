@@ -16,6 +16,6 @@
 ```json
 {
     "status": "success",
-    "token": "bDT4E3dmlpVXTa4zjvZcAgLU2qunocyHzebFhZnA"
+    "user-token": "bDT4E3dmlpVXTa4zjvZcAgLU2qunocyHzebFhZnA"
 }
 ```

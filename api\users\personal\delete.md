@@ -1,0 +1,1 @@
+`DELETE` `api/users/personal/:id`

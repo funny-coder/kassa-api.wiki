@@ -7,7 +7,7 @@
 
 ```json 
 {
-    "status": "true",
+    "status": true,
     "message": "Пользователь найден"
 }
 ```
@@ -15,7 +15,7 @@
 
 ```json 
 {
-    "status": "false",
+    "status": false,
     "message": "Пользователь не найден"
 }
 ```

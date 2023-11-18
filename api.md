@@ -1,5 +1,6 @@
 ## Кабинет пользователя
 Пользователи
+* [Проверка занятости логина](api\users\exists)
 * [Регистрация](api\users\registrations)
 * [Подтверждение эл. почты](api\users\confirm-email)
 * [Авторизация (вход в систему)](api\users\login)

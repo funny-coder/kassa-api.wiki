@@ -1,4 +1,5 @@
 `GET`  `/api/users/kassas/personal?kassa=:kassa_id`
+
 Необходимо предоставить токен пользователя
 
 

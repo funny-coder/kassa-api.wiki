@@ -12,6 +12,10 @@
 * [Отвязка кассы от пользователя](api\users\kassas\unlink)
 * [Удаление кассы пользователя](api\users\kassas\delete)
 
+* [Просмотр сотрудников кассы](api\users\kassas\personal\get)
+* [Изменение списка сотрудников кассы](api\users\kassas\personal\patch)
+
+
 Струдники
 * [Список сотрудников](api\users\personal\select)
 * [Создание сотрудника](api\users\personal\create)

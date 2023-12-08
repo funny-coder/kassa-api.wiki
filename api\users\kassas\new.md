@@ -7,7 +7,7 @@
 Пример запроса
 ```
 curl --location --request POST 'domain/api/users/kassas/new' \
---header 'token: g38bXqLj8vGxV0c0TghTKfYeWuzwW2gcA2LGe58M'
+--header 'user-token: g38bXqLj8vGxV0c0TghTKfYeWuzwW2gcA2LGe58M'
 ```
 
 В ответ будет возвращен обновленный список касс

@@ -9,7 +9,7 @@
 
 ```
 curl --location --request DELETE 'domain/api/users/kassas/2' \
---header 'token: bDT4E3dmlpVXTa4zjvZcAgLU2qunocyHzebFhZnA'
+--header 'user-token: bDT4E3dmlpVXTa4zjvZcAgLU2qunocyHzebFhZnA'
 
 ```
 

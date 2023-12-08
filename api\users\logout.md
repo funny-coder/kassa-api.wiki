@@ -4,5 +4,5 @@
 
 ```
 curl --location --request POST 'domain/api/users/logout' \
---header 'token: EiuA2u4RpjHuBAgn6LOMHR941quEorHpeBdMuIrO'
+--header 'user-token: EiuA2u4RpjHuBAgn6LOMHR941quEorHpeBdMuIrO'
 ```

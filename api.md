@@ -10,6 +10,7 @@
 * [Список касс](api\users\kassas)
 * [Создать кассу](api\users\kassas\new)
 * [Отвязка кассы от пользователя](api\users\kassas\unlink)
+* [Изменение данных о кассе](api\users\kassas\patch)
 * [Удаление кассы пользователя](api\users\kassas\delete)
 
 * [Просмотр сотрудников кассы](api\users\kassas\personal\get)

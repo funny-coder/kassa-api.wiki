@@ -11,9 +11,9 @@
 [
     {
         "id": 1,
-        "first_name": "Новый сотрудник",
-        "last_name": null,
-        "middle_name": null,
+        "first_name": "Шарипова",
+        "last_name": "Малика",
+        "middle_name": "Рустамовна",
         "person_role": null,
         "dcreate": null,
         "dmodify": null
@@ -28,5 +28,6 @@
         "dmodify": "2023-11-14 04:29:02"
     }
 ]
+
 
 ```

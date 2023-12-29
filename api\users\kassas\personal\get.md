@@ -20,9 +20,9 @@
     },
     {
         "id": 3,
-        "first_name": "Иванов",
-        "last_name": "Иван",
-        "middle_name": "Иванович",
+        "first_name": "Иванова",
+        "last_name": "Лидия",
+        "middle_name": "Петровна",
         "person_role": null,
         "dcreate": "2023-11-14 04:29:02",
         "dmodify": "2023-11-14 04:29:02"
